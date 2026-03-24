@@ -1,0 +1,41 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  img {
+    display: block;
+  }
+}
+
+@layer utilities {
+  .portfolio-media-frame {
+    @apply flex items-start justify-center overflow-hidden bg-white px-3 pt-3 md:px-2 md:pt-2;
+  }
+
+  .portfolio-thumb-poster {
+    object-fit: cover;
+    object-position: center 13%;
+  }
+
+  .portfolio-thumb-web,
+  .portfolio-thumb-mobile {
+    object-fit: contain;
+    object-position: center top;
+  }
+
+  @media (min-width: 768px) {
+    .portfolio-thumb-poster {
+      object-position: center 15%;
+    }
+  }
+}
+
